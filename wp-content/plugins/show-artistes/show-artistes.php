@@ -144,3 +144,4 @@ function show_artistes_form_shortcode() {
 }
 add_shortcode( 'form_artiste', 'show_artistes_form_shortcode' );
 
+
